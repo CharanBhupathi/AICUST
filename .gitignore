@@ -1,0 +1,15 @@
+# Model files
+distilbert_ecom_model_new/
+*.pt
+*.bin
+*.ckpt
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
