@@ -13,3 +13,13 @@ __pycache__/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Python environments and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
